@@ -3589,3 +3589,75 @@ https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts?tab=readme-ov
 ```
 
 https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts?tab=readme-ov-file#no-118-game-asset---steampunk-miniature-clockwork-machine
+
+# Profile / Avatar - Extreme Macro Moth on Freckled Cheek
+
+```json
+{
+  "prompt": {
+    "meta": {
+      "camera": "Full-frame DSLR",
+      "lens": "100mm macro",
+      "aperture": "f/2.8",
+      "aspect_ratio": "9:16",
+      "style": "fine-art macro photography, National Geographic meets editorial fashion, almost surreal realism"
+    },
+    "subject": {
+      "human": {
+        "identity": "{argument name=\"subject\" default=\"young person with auburn-red hair\"}",
+        "skin": "fair skin with heavy natural freckles scattered across cheeks and nose",
+        "eye": {
+          "visibility": "one eye visible in sharp focus on the left side of the frame",
+          "color": "piercing pale blue-grey",
+          "lashes": "fine individual eyelashes catching warm light"
+        },
+        "hair": "auburn-red, softly lit"
+      },
+      "moth": {
+        "position": "resting on the cheek, partially covering the nose",
+        "size": "large and delicate",
+        "wings": {
+          "base_color": "cream-ivory",
+          "veining": "dark brown veins",
+          "accents": "soft gold-ochre patches at the wing base",
+          "markings": "tiny crimson-red markings near the thorax",
+          "eye_spots": "two small dark circular eye-spots on the lower wing"
+        },
+        "antennae": "long, elegant, segmented, curving upward past the human eye",
+        "body_texture": "visible fine hair-like scales covering the body"
+      }
+    },
+    "environment": {
+      "background": "creamy out-of-focus bokeh",
+      "palette": ["cream", "rust", "amber", "umber"],
+      "atmosphere": "moody, ethereal, intimate"
+    },
+    "lighting": {
+      "type": "warm cinematic lighting with soft golden rim light",
+      "mood": "rich earth-tone palette, soft highlights along the moth's wing edges and eyelashes"
+    },
+    "camera_framing": {
+      "shot_type": "extreme macro close-up portrait",
+      "focus": "razor-sharp on the moth's wing texture and the human eye",
+      "depth_of_field": "shallow, creamy falloff into background bokeh",
+      "detail_level": "skin-pore level texture, individual wing scales visible"
+    },
+    "mood": {
+      "energy": "quiet, surreal, reverent",
+      "realism": "photorealistic with editorial fine-art sensibility"
+    },
+    "negative_prompt": [
+      "plastic texture",
+      "cartoon look",
+      "3d render",
+      "overexposed highlights",
+      "flat lighting",
+      "warped anatomy",
+      "extra limbs",
+      "distorted moth wings",
+      "text",
+      "watermark"
+    ]
+  }
+}
+```

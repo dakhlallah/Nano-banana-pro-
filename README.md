@@ -4,7 +4,7 @@
 
 ### a living archive of reproducible json prompts for google's nano banana pro
 
-<sub>46 prompts · structured schemas · ready to paste</sub>
+<sub>47 prompts · structured schemas · ready to paste</sub>
 
 <br/>
 
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-<sub>nine of forty-six. the rest live in <a href="./pro%20json.md"><code>pro json.md</code></a></sub>
+<sub>nine of forty-seven. the rest live in <a href="./pro%20json.md"><code>pro json.md</code></a></sub>
 
 </div>
 
@@ -58,7 +58,7 @@ every prompt in this archive is a schema — camera, subject, lighting, environm
 ## the archive
 
 <table>
-<tr><td><strong>profile · avatar</strong></td><td>17 prompts · mirror selfies, portraits, editorial looks</td></tr>
+<tr><td><strong>profile · avatar</strong></td><td>18 prompts · mirror selfies, portraits, macro close-ups, editorial looks</td></tr>
 <tr><td><strong>social media</strong></td><td>13 prompts · candids, night shots, luxury campaigns</td></tr>
 <tr><td><strong>cinematic</strong></td><td>02 prompts · rain portraits, cockpit selfies</td></tr>
 <tr><td><strong>game asset</strong></td><td>02 prompts · viking carvings, clockwork machines</td></tr>
