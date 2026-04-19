@@ -1,107 +1,112 @@
-# 🍌 Nano Banana Pro — Reproducible JSON Prompts
+<div align="center">
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Prompts](https://img.shields.io/badge/Prompts-46-blue.svg)](./pro%20json.md)
-[![Style](https://img.shields.io/badge/Format-JSON-orange.svg)](./pro%20json.md)
+# nano · banana · pro
 
-> A curated collection of **46 reproducible JSON prompts** for Google Gemini's Nano Banana Pro image model — ready to copy, paste, and generate.
+### a living archive of reproducible json prompts for google's nano banana pro
+
+<sub>46 prompts · structured schemas · ready to paste</sub>
+
+<br/>
+
+</div>
+
+<table align="center" border="0">
+<tr>
+<td><img src="https://github.com/user-attachments/assets/3cdc2170-62e1-48d7-a17e-2407dc127ac2" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/36eae638-3b06-422c-a251-1305a001baa9" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/efefb4d9-1d65-40a4-8046-20f9a635ca7a" width="240"/></td>
+</tr>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/0bb69b69-e3ed-4ef0-8870-8a4ce4795505" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/8d577a95-af0a-48b0-ad0a-e860ebf2e162" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/45842fc6-17ab-410b-895f-453a3b8db6ee" width="240"/></td>
+</tr>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/adaf6d64-9269-4719-94ba-e165585680b3" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/00be05df-05d5-43da-8687-9e2f50bbfe25" width="240"/></td>
+<td><img src="https://github.com/user-attachments/assets/a3165cbe-eb66-4583-8e04-e92c7fbf773e" width="240"/></td>
+</tr>
+</table>
 
 <div align="center">
-  <img src="public/images/nano-banana-pro-prompts-cover-en.png" alt="Nano Banana Pro Prompts" width="100%" />
+
+<sub>nine of forty-six. the rest live in <a href="./pro%20json.md"><code>pro json.md</code></a></sub>
+
 </div>
 
 ---
 
-## 🚀 Quick Start
+## the premise
 
-1. Open [**pro json.md**](./pro%20json.md)
-2. Copy any JSON prompt block
-3. Paste into [Gemini](https://gemini.google.com) or any Nano Banana Pro interface
-4. Swap the `{argument name="..." default="..."}` placeholders with your own values
-5. Generate 🎨
+prose prompts break. they drift, they hallucinate, they refuse to reproduce.
 
-## ✨ Why JSON Prompts?
+**structured json prompts don't.**
 
-| Benefit | What it means for you |
-|---------|------------------------|
-| 🎯 **Reproducible** | Structured schema → consistent results across runs |
-| 🔧 **Customizable** | Change only the fields you need (subject, outfit, location…) |
-| 🧱 **Composable** | Mix and match blocks from different prompts |
-| 📏 **Precise** | Lock camera, lighting, framing, and mood parameters |
+every prompt in this archive is a schema — camera, subject, lighting, environment, mood, negatives — engineered so you can regenerate the same look across sessions, swap one field without breaking the rest, and stack pieces from different prompts into something new.
 
-## 📚 What's Inside
+## how to use it
 
-<div align="center">
+```
+1.  open  →  pro json.md
+2.  pick  →  any prompt that catches your eye
+3.  copy  →  the json block
+4.  swap  →  {argument name="subject" default="..."} with your own values
+5.  paste →  gemini / nano banana pro api
+6.  ship
+```
 
-| Category | Count | Examples |
-|----------|------:|----------|
-| 👤 Profile / Avatar | 17 | Mirror selfies, beach portraits, fashion shots |
-| 📱 Social Media Post | 13 | Influencer candids, editorial campaigns, night portraits |
-| 🎬 Cinematic / YouTube | 2 | Rain portraits, pilot selfies |
-| 🎮 Game Asset | 2 | Viking carvings, steampunk clockwork |
-| 🛍️ E-commerce | 1 | Macro product photography |
-| 📊 Infographic | 1 | Futuristic AI lab scenes |
-| 🎭 Other Scenes | 10 | Otaku rooms, fisheye, liquid pours, reflections |
+## the archive
 
-**Total: 46 hand-picked JSON prompts**
+<table>
+<tr><td><strong>profile · avatar</strong></td><td>17 prompts · mirror selfies, portraits, editorial looks</td></tr>
+<tr><td><strong>social media</strong></td><td>13 prompts · candids, night shots, luxury campaigns</td></tr>
+<tr><td><strong>cinematic</strong></td><td>02 prompts · rain portraits, cockpit selfies</td></tr>
+<tr><td><strong>game asset</strong></td><td>02 prompts · viking carvings, clockwork machines</td></tr>
+<tr><td><strong>e-commerce</strong></td><td>01 prompt · macro product photography</td></tr>
+<tr><td><strong>infographic</strong></td><td>01 prompt · scientific lab scenes</td></tr>
+<tr><td><strong>scenes</strong></td><td>10 prompts · otaku rooms, fisheye, liquid pours</td></tr>
+</table>
 
-</div>
-
-## 🎨 Featured Prompts
-
-### Luxury Hotel Mirror Selfie
-<img src="https://cms-assets.youmind.com/media/1776495133329_vugjfy_HGBlxgcaYAA2cLD.jpg" width="400" alt="Luxury Hotel Mirror Selfie" />
-
-Parametric mirror-selfie prompt with configurable subject, outfit, and location. iPhone 17 Pro realism, 35mm lens, warm 3200K indoor light.
-
-### Otaku Room Mirror Selfie
-<img src="https://github.com/user-attachments/assets/36eae638-3b06-422c-a251-1305a001baa9" width="400" alt="Otaku Room Scene" />
-
-Detailed blue-tone bedroom scene with full camera, lighting, wardrobe, and environment specs. Perfect for anime-inspired aesthetic content.
-
-### Steampunk Miniature Clockwork
-<img src="https://cms-assets.youmind.com/media/1776129405873_agbboe_HFkBa_XXsAAIeos.jpg" width="400" alt="Steampunk Clockwork" />
-
-Turn any subject into an intricate brass-and-copper miniature clockwork sculpture with customizable subject parameter.
-
-**[👉 Browse all 46 prompts →](./pro%20json.md)**
-
-## 🛠️ Prompt Anatomy
-
-Most prompts follow this reproducible structure:
+## anatomy of a prompt
 
 ```json
 {
   "prompt": {
-    "meta": { "camera": "...", "lens": "...", "aspect_ratio": "4:5" },
-    "subject": { "identity": "...", "face": {...}, "hair": {...}, "pose": {...} },
-    "environment": { "location": "...", "details": [...], "atmosphere": "..." },
-    "lighting": { "type": "...", "temperature": "3200K", "effect": "..." },
-    "camera_framing": { "shot_type": "...", "framing": "...", "focus": "..." },
-    "mood": { "energy": "...", "realism": "..." },
-    "negative_prompt": [ "plastic texture", "cartoon look", "..." ]
+    "meta":           { "camera": "iPhone 17 Pro", "lens": "35mm", "aspect_ratio": "4:5" },
+    "subject":        { "identity": "…", "face": { … }, "pose": { … }, "outfit": { … } },
+    "environment":    { "location": "…", "details": [ … ], "atmosphere": "…" },
+    "lighting":       { "type": "…", "temperature": "3200K", "effect": "…" },
+    "camera_framing": { "shot_type": "…", "framing": "…", "focus": "…" },
+    "mood":           { "energy": "…", "realism": "…" },
+    "negative_prompt": [ "plastic texture", "cartoon look", "warped hands" ]
   }
 }
 ```
 
-Swap placeholders like `{argument name="subject" default="..."}` with your own values.
+swap any leaf. keep the rest. the structure does the heavy lifting.
 
-## 🤝 Contributing
+## three to try first
 
-Found a great Nano Banana Pro prompt? Open an issue or PR!
+— [**luxury hotel mirror selfie**](./pro%20json.md#profile--avatar---luxury-hotel-mirror-selfie) · parametric, iphone-realistic, warm 3200K room light
 
-## 📄 License & Attribution
+— [**otaku room scene**](./pro%20json.md#detailed-mirror-selfie-otaku-room-scene) · full room + wardrobe + camera spec, blue tone
 
-Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)**.
-
-This collection is curated and extended from the community, with structural inspiration from [**YouMind-OpenLab/awesome-nano-banana-pro-prompts**](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts). All prompts retain attribution to their original authors inline in [pro json.md](./pro%20json.md).
-
-If you believe any content infringes on your rights, please open an issue — we will remove it promptly.
+— [**steampunk clockwork**](./pro%20json.md#game-asset---steampunk-miniature-clockwork-machine) · turn any subject into a brass miniature
 
 ---
 
 <div align="center">
 
-**⭐ Star this repo if it helped you generate something beautiful.**
+<sub>
+
+licensed **cc by 4.0** · structure inspired by <a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts">youmind-openlab</a>
+
+if a prompt infringes, open an issue — removed the same day
+
+<br/>
+
+<em>star the repo if you ship something beautiful with it</em>
+
+</sub>
 
 </div>
